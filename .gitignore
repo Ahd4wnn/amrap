@@ -1,7 +1,10 @@
 # Node
 node_modules/
 dist/
+# Environments
 .env
+.env.*
+!.env.example
 
 # Python
 __pycache__/
